@@ -1,0 +1,28 @@
+{
+  "name": "supply-chain-risk-api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "ingest": "tsx src/jobs/ingest.ts"
+  },
+  "dependencies": {
+    "hono": "^4.3.0",
+    "@hono/zod-validator": "^0.2.1",
+    "drizzle-orm": "^0.30.10",
+    "@neondatabase/serverless": "^0.9.3",
+    "@upstash/redis": "^1.31.3",
+    "zod": "^3.23.4",
+    "date-fns": "^3.6.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.57.0",
+    "drizzle-kit": "^0.21.4",
+    "typescript": "^5.4.5",
+    "tsx": "^4.11.0",
+    "@cloudflare/workers-types": "^4.20240512.0"
+  }
+}
